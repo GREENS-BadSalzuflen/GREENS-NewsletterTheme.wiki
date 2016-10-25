@@ -1,5 +1,75 @@
 Nachdem der _extensions_ Ordner im _wp-content_ Verzeichnis der WordPress Installation liegt kann die Konfiguration des Newsletter Plug-Ins beginnen. An dieser Stelle wird vorausgesetzt, dass Sie das Newsletter Plug-In bereits in dessen Grundeinstellungen konfiguriert haben.
 
+## Listen erstellen
+### Anmeldeformular Felder
+
+![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-CreateLists.png)
+
+Bleiben Sie im Reiter _Main profile fields_ und definieren Sie **Email**
+> Field label (Feldwert)
+```
+E-Mail
+```
+> Error message (Fehlermeldung)
+```
+Bitte gib deine E-Mail-Adresse ein.
+```
+
+Definieren Sie **Name or first name**
+> Field label (Feldwert)
+```
+Vorname
+```
+> When to show (Wann sichtbar)
+```
+Even in subscription forms (also auch im Widget)
+```
+> Rules (gemeint ist ob der Wert optional ist oder nicht. Die Abonnenten sollen aber mit Vornamen in der E-Mail angesprochen werden, deshalb wird dieser Wert benötigt)
+```
+Required (Benötigt)
+```
+> Error message (Fehlermeldung)
+```
+Bitte gib deinen Vornamen ein.
+```
+
+![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-CreateLists-Fields1.png)
+
+Die Werte bei **Sex/Gender** werden in dieser Konfiguration nicht benötigt. Es ist aber auch möglich das Geschlecht zu erheben.
+
+Definieren Sie **Button labels**
+> Subscribe button
+```
+Jetzt anmelden
+```
+> Save button
+```
+Speichern
+```
+
+Definieren Sie **Privacy check box**
+> Enabled?
+```
+Yes (Ja, dies ist in Deutschland Pflicht)
+```
+> Label
+```
+Deine Daten werden von BÜNDNIS 90/DIE GRÜNEN Musterverband und nur für den Newsletterversand verarbeitet. Sie werden nicht an Dritte weitergegeben. Lies bitte mehr in unseren Datenschutzverpflichtungen.
+```
+> Privacy URL. Link zur Datenschutzerklärung / Impressum.
+```
+Beispiel:
+http://gruene-bad-salzuflen.de/service/impressum/
+```
+> Error message
+```
+Bitte akzeptiere den Datenschutzhinweis.
+```
+
+Klicken Sie am Ende der Seite auf Speichern.
+
+![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-CreateLists-Fields2.png)
+
 ## Einstellungen
 ### Generelle Einstellungen
 Begeben Sie sich in den Reiter _Erweiterte Einstellungen_.
@@ -27,19 +97,19 @@ Klicken Sie am Ende der Seite auf Speichern.
 ![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-Settings.png)
 
 ### Unternehmensinformation
-Bleiben Sie erst im Reiter _Generelle Einstellungen_ und definieren Sie den **Titel**:
+Bleiben Sie zunächst im Reiter _Generelle Einstellungen_ und definieren Sie den **Titel**
 > Ersetzten Sie Musterverband durch Ihren Orts- oder Kreisverband mit Namen
 ```
 Newsletter BÜNDNIS 90/DIE GRÜNEN Musterverband
 ```
 
-Definieren Sie den **Blog or company name**:
+Definieren Sie den **Blog or company name**
 > Ersetzten Sie Musterverband durch Ihren Orts- oder Kreisverband mit Namen
 ```
 BÜNDNIS 90/DIE GRÜNEN Musterverband
 ```
 
-Definieren Sie die **Adresse**:
+Definieren Sie die **Adresse**
 > Ersetzen Sie die Platzhalter mit Ihren Angaben.
 > Achten Sie auf das Komma, dies wird benötigt um im Layout einen Zeilenumbruch zu erzeugen
 ```
