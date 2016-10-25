@@ -1,4 +1,4 @@
-Nachdem der _extensions_ Ordner im _wp-content_ Verzeichnis der WordPress Installation liegt kann die Konfiguration des Newsletter Plug-Ins beginnen. An dieser Stelle wird vorausgesetzt, dass Sie das Newsletter Plug-In bereits in dessen Grundeinstellungen konfiguriert haben.
+Nachdem der _extensions_ Ordner im _wp-content_ Verzeichnis der WordPress Installation liegt kann die Konfiguration des Newsletter Plug-Ins beginnen. An dieser Stelle wird vorausgesetzt, dass Sie das Newsletter Plug-In bereits in dessen Grundeinstellungen konfiguriert haben. Gemeint ist damit, dass Sie die Absender E-Mail-Adresse hinterlegt und/oder die SMTP Einstellungen getätigt haben. Im Weiteren wird hier nur die Abstimmung mit der Vorlage erläutert.
 
 ## Listen erstellen
 ### Anmeldeformular Felder
