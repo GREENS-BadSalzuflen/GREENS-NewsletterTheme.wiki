@@ -25,9 +25,9 @@ Vergewissern Sie sich, dass Ihre Daten am Ende der E-Mail stimmen (4, pinker Kas
 
 Das Profilbild wird entweder von Gravatar.com geladen (falls Sie dies verknüpft haben) oder direkt vom Server. Weitere Informationen finden Sie [hier](https://github.com/GREENS-BadSalzuflen/GREENS-NewsletterTheme/wiki/Wissenswertes#autor-profilbild) dazu.
 
-Danach klicken Sie auf aktualisieren für eine Vorschau (5). Dann muss in der Vorschau (rechts) nun auch der von Ihnen zuvor eingegebene Betreff als Überschrift in weiß angezeigt werden (6).
+Danach klicken Sie auf **aktualisieren für eine Vorschau** (5). Dann muss in der Vorschau (rechts) nun auch der von Ihnen zuvor eingegebene Betreff als Überschrift in weiß angezeigt werden (6).
 
-Sollte alles richtig sein, klicken Sie auf weiter (7).
+Sollte alles richtig sein, **klicken Sie auf weiter** (7).
 
 ![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-Newsletter4.png)
 
