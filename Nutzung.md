@@ -13,6 +13,10 @@ Auf der folgenden Seite muss nun ein Design ausgewählt werden. Wählen Sie hier
 
 ![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-Newsletter3.png)
 
+
+***
+
+
 Auf dieser Seite muss bereits der Betreff der E-Mail / des Newsletters angeben werden (1).
 
 Optional können Sie in Ihrem Beitrag bereits existierende Einträge von der Homepage einbetten (2). Diese erscheinen dann unter Ihrem Post (3, unter den blauen Pfeilen).
@@ -27,6 +31,9 @@ Sollte alles richtig sein, klicken Sie auf weiter (7).
 
 ![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-Newsletter4.png)
 
+
+***
+
 Dies ist der eigentliche Editor zum Erstellen der Nachricht. Die zuvor vergebene Überschrift / Betreff können Sie an dieser Stelle zwar noch ändern, aber es wird nicht mehr mit in die E-Mail übernommen, deshalb bitte nicht mehr ändern.
 
 Sie haben sich wahrscheinlich schon gewundert, warum in der E-Mail {name} steht (2). Dies ist ein Platzhalter und wird automatisch durch den Vornamen der Empfänger ersetzt. Ähnlich wie Serienbriefe in Office.
@@ -39,6 +46,9 @@ _Achtung: Die Nachricht wurde damit noch nicht versendet!_
 Gehen Sie dazu auf **Zurück** in das Hauptmenü (5).
 
 ![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-Newsletter5.png)
+
+
+***
 
 In diesem letzten Schritt müssen Sie noch auf **Auslieferungssystem starten** klicken. Fertig!
 
