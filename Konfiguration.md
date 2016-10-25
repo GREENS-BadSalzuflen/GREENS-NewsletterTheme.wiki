@@ -1,7 +1,9 @@
 Nachdem der _extensions_ Ordner im _wp-content_ Verzeichnis der WordPress Installation liegt kann die Konfiguration des Newsletter Plug-Ins beginnen. An dieser Stelle wird vorausgesetzt, dass Sie das Newsletter Plug-In bereits in dessen Grundeinstellungen konfiguriert haben.
 
 ## Einstellungen
-### Erweiterte Einstellungen
+### Generelle Einstellungen
+Begeben Sie sich in den Reiter _Erweiterte Einstellungen_.
+
 Aktivieren Sie **Enable access to blog editors?** um Redakteuren zu erlauben Newsletter zu schreiben.
 
 Unter Custom CSS müssen Sie gegebenenfalls das CSS für Ihre Homepage anpassen.
@@ -21,6 +23,8 @@ Unter Custom CSS müssen Sie gegebenenfalls das CSS für Ihre Homepage anpassen.
 ```
 
 Klicken Sie am Ende der Seite auf Speichern.
+
+![](https://raw.githubusercontent.com/wiki/GREENS-BadSalzuflen/GREENS-NewsletterTheme/img/Newsletter-Settings.png)
 
 ### Unternehmensinformation
 Bleiben Sie erst im Reiter _Generelle Einstellungen_ und definieren Sie den **Titel**:
