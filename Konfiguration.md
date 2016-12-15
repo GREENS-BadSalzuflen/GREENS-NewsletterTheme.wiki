@@ -78,6 +78,19 @@ Aktivieren Sie **Enable access to blog editors?** um Redakteuren zu erlauben New
 
 Unter Custom CSS müssen Sie gegebenenfalls das CSS für Ihre Homepage anpassen.
 ```
+.tnp-subscription label {
+    display: inline;
+}
+
+.tnp-widget label {
+    display: inline;
+}
+
+.tnp-widget input[type=text], .tnp-widget input[type=email] {
+    padding: 10px 0px;
+}
+
+/* ALTE VERSION */
 .newsletter table {
     border-collapse: separate;
     border-spacing: 0 5px;
